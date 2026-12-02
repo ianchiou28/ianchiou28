@@ -10,8 +10,6 @@
   </p>
 
   <p>
-    <a href="https://ianchiou28.github.io/"><b>Personal Website</b></a>
-    &nbsp;&middot;&nbsp;
     <a href="#publications"><b>Publications</b></a>
     &nbsp;&middot;&nbsp;
     <a href="https://github.com/ianchiou28?tab=repositories"><b>Projects</b></a>
@@ -57,27 +55,22 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <h3><a href="https://github.com/ianchiou28/EchoPolis">EchoPolis</a></h3>
       <p>An LLM-agent-powered financial digital twin for exploring markets where information is incomplete.</p>
       <sub>Python · LLM Agents · Quantitative Finance</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ianchiou28/MutsumiPet">MutsumiPet</a></h3>
       <p>A transparent desktop companion for macOS and Windows, with animation, wandering, drag interactions, and dialogue.</p>
       <sub>SwiftUI · WPF · Desktop</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ianchiou28/ats">ATS</a></h3>
       <p>An offline audio-to-subtitle tool powered by OpenAI Whisper, with automatic language detection.</p>
       <sub>Python · Whisper · Speech Recognition</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://ianchiou28.github.io/">Personal Website</a></h3>
-      <p>A home for my projects, experiments, and notes on AI, finance, and the things I am learning.</p>
-      <sub>Web · Portfolio · Notes</sub>
     </td>
   </tr>
 </table>
