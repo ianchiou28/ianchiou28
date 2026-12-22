@@ -2,7 +2,7 @@
 
   <h1>Hi, I'm Ian Chiou 👋</h1>
 
-  <p><b>Shin-Sheng Chiou</b> &nbsp;&middot;&nbsp; Digital Economics · Artificial Intelligence · Financial Markets</p>
+  <p>Digital Economics · Artificial Intelligence · Financial Markets</p>
 
   <p>
     Digital Economics student at <a href="https://www.nju.edu.cn/"><b>Nanjing University</b></a>.<br/>
@@ -35,7 +35,6 @@
       <a href="https://arxiv.org/abs/2612.21195"><img src="https://img.shields.io/badge/Paper-arXiv-1a1b27?style=flat-square" alt="arXiv:2612.21195" /></a>
       <br/><br/>
       <b><a href="https://arxiv.org/abs/2612.21195">GenMarketBench: A Leakage-Safe Benchmark for Evaluating Generative Market Models under Unseen Crises</a></b><br/>
-      <sub><b>Shin-Sheng Chiou</b>, Kei Hin Li</sub><br/>
       <sub><i>AAAI Conference on Artificial Intelligence (AAAI 2027) · Accepted</i></sub>
     </td>
   </tr>
@@ -46,49 +45,10 @@
       <a href="https://dl.acm.org/doi/10.1145/3858063.3858684"><img src="https://img.shields.io/badge/Paper-ACM_DL-1a1b27?style=flat-square" alt="ACM Digital Library" /></a>
       <br/><br/>
       <b><a href="https://dl.acm.org/doi/10.1145/3858063.3858684">FAAB: A Benchmark for Fault Detection and Responsibility Attribution in Financial Multi-Agent Workflows</a></b><br/>
-      <sub><b>ShinSheng Chiou</b>, Ziyao Zhan</sub><br/>
       <sub><i>ICAIF '26: Proceedings of the 7th ACM International Conference on AI in Finance, pp. 1–9</i></sub>
     </td>
   </tr>
 </table>
-
-### Featured Projects
-
-<table>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3><a href="https://github.com/ianchiou28/EchoPolis">EchoPolis</a></h3>
-      <p>An LLM-agent-powered financial digital twin for exploring markets where information is incomplete.</p>
-      <sub>Python · LLM Agents · Quantitative Finance</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ianchiou28/MutsumiPet">MutsumiPet</a></h3>
-      <p>A transparent desktop companion for macOS and Windows, with animation, wandering, drag interactions, and dialogue.</p>
-      <sub>SwiftUI · WPF · Desktop</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ianchiou28/ats">ATS</a></h3>
-      <p>An offline audio-to-subtitle tool powered by OpenAI Whisper, with automatic language detection.</p>
-      <sub>Python · Whisper · Speech Recognition</sub>
-    </td>
-  </tr>
-</table>
-
-### About Me
-
-```yaml
-name: Ian Chiou (Shin-Sheng Chiou)
-affiliation: Nanjing University (NJU) · Digital Economics
-research_interests:
-  - Generative Market Models & Distributional Calibration
-  - Financial Multi-Agent Systems & Fault Attribution
-  - Large Language Models & Quantitative Finance
-publications:
-  - AAAI 2027 (Accepted, First Author)
-  - ICAIF 2026 (First Author)
-```
 
 ### Contributions
 
