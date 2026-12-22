@@ -32,9 +32,10 @@
     <td>
       <img src="https://img.shields.io/badge/AAAI_2027-Accepted-7aa2f7?style=flat-square&labelColor=1a1b27" alt="AAAI 2027 Accepted" />
       <img src="https://img.shields.io/badge/First_Author-1a1b27?style=flat-square" alt="First Author" />
+      <a href="https://arxiv.org/abs/2612.21195"><img src="https://img.shields.io/badge/Paper-arXiv-1a1b27?style=flat-square" alt="arXiv:2612.21195" /></a>
       <br/><br/>
-      <b>Benchmarking Generative Market Models by Distributional Calibration under Unseen Crises</b><br/>
-      <sub><b>Shin-Sheng Chiou</b>, Li Kei Hin</sub><br/>
+      <b><a href="https://arxiv.org/abs/2612.21195">GenMarketBench: A Leakage-Safe Benchmark for Evaluating Generative Market Models under Unseen Crises</a></b><br/>
+      <sub><b>Shin-Sheng Chiou</b>, Kei Hin Li</sub><br/>
       <sub><i>AAAI Conference on Artificial Intelligence (AAAI 2027) · Accepted</i></sub>
     </td>
   </tr>
